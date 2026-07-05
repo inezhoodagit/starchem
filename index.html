@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A.K. Baloobhai & Company</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="A.K. Baloobhai and Company home">
+        <img src="assets/star-brand-logo.png" alt="Star Brand Stain Removers logo" class="brand-logo">
+        <span>
+          <strong>A.K. Baloobhai &amp; Company</strong>
+          <small>Star Brand Stain Removers</small>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#founders">Founders</a>
+        <a href="#stain-chat">Stain Help</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Established 1958</p>
+          <h1>A.K. Baloobhai &amp; Company</h1>
+          <p class="lede">
+            A trusted business serving customers across India with care,
+            consistency, and a long-standing family company reputation.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="tel:+91982118936">Call +91 982118936</a>
+            <a class="button secondary" href="mailto:akbaloobhai@hotmail.com">Email Us</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Company brand mark">
+          <img src="assets/star-brand-logo.png" alt="Star Brand logo">
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Company highlights">
+        <div>
+          <strong>Since 1958</strong>
+          <span>Decades of business experience</span>
+        </div>
+        <div>
+          <strong>All over India</strong>
+          <span>Available to customers nationwide</span>
+        </div>
+        <div>
+          <strong>SME Registered</strong>
+          <span>Authorised licence holders</span>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About the business</p>
+          <h2>Built on reliability, service, and trust.</h2>
+        </div>
+        <p>
+          A.K. Baloobhai &amp; Company has been operating since 1958 and is
+          described as an authorised licence holder and SME registered company.
+          The business is known by its Star Brand identity and serves customers
+          all over India.
+        </p>
+      </section>
+
+      <section class="section founders" id="founders">
+        <div class="legacy-mark" aria-label="A.K. Baloobhai company legacy">
+          <span>AK</span>
+          <strong>Since 1958</strong>
+          <small>A.K. Baloobhai &amp; Co.</small>
+        </div>
+        <div>
+          <p class="eyebrow">Founders &amp; company</p>
+          <h2>Known by name, backed by years of work.</h2>
+          <div class="founder-grid">
+            <article>
+              <span class="initials">AK</span>
+              <h3>A.K. Baloobhai</h3>
+              <p>Founder name carried in the company identity.</p>
+            </article>
+            <article>
+              <span class="initials">CO</span>
+              <h3>A.K. Baloobhai &amp; Co.</h3>
+              <p>Established company with a trusted Star Brand identity.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-section" id="stain-chat">
+        <div class="chat-intro">
+          <p class="eyebrow">AI stain help</p>
+          <h2>Ask which remover to use.</h2>
+          <p>
+            Type the stain problem and garment detail. The assistant uses the
+            remover information from the pamphlet to suggest the closest match.
+          </p>
+          <div class="quick-prompts" aria-label="Example stain questions">
+            <button type="button" data-prompt="Ball pen ink on my shirt">Ball pen ink</button>
+            <button type="button" data-prompt="Tea stain on a white garment">Tea on white garment</button>
+            <button type="button" data-prompt="Black grease stain on clothes">Black grease</button>
+            <button type="button" data-prompt="Marker stain on garment">Marker stain</button>
+          </div>
+        </div>
+        <div class="chatbot" aria-label="Stain remover chatbot">
+          <div class="chatbot-header">
+            <span class="chatbot-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Star Brand Assistant</strong>
+              <small>Local stain-remover guide</small>
+            </div>
+          </div>
+          <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <div class="message bot">
+              Tell me the stain and garment type. For example: “rust stain on cotton” or “tea stain on white shirt.”
+            </div>
+          </div>
+          <form class="chat-form" id="chatForm">
+            <label class="sr-only" for="chatInput">Describe your stain problem</label>
+            <input id="chatInput" name="chatInput" type="text" autocomplete="off" placeholder="Describe the stain problem...">
+            <button type="submit">Ask</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Reach A.K. Baloobhai &amp; Company</h2>
+        </div>
+        <div class="contact-list">
+          <a href="tel:+91982118936">+91 982118936</a>
+          <a href="mailto:akbaloobhai@hotmail.com">akbaloobhai@hotmail.com</a>
+          <a href="https://www.starstainremovers.com">www.starstainremovers.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>A.K. Baloobhai &amp; Company</span>
+      <span>Star Brand Stain Removers</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
